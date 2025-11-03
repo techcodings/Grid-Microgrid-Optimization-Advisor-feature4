@@ -1,0 +1,122 @@
+/* ================================
+   EnergyVerse Neon — Green + Yellow Edition
+================================ */
+
+:root {
+  --bg: #050f05;
+  --bg-card: rgba(12,20,12,0.55);
+  --border: rgba(180,255,0,0.25);
+  --text: #e8ffd3;
+
+  /* Neon Colors */
+  --accent: #d8ff34;       /* Yellow-Lime */
+  --accent-dark: #9aff2c;  /* Greenish Yellow */
+  --accent-glow: rgba(200,255,60,0.5);
+  --sub: #97ff6d;
+}
+
+/* Base */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(180deg,#001403,#000b03);
+  color: var(--text);
+}
+
+/* Page container */
+.ev-container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  animation: fadeUp .4s ease;
+}
+
+/* Headings */
+.ev-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--accent);
+  text-shadow: 0 0 14px var(--accent-glow), 0 0 28px var(--accent-glow);
+}
+
+/* Input grid — compact */
+.ev-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 45%);
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Label */
+.ev-field label {
+  font-size: 13px;
+  margin-bottom: 4px;
+  opacity: .9;
+}
+
+/* Input — reduced width & compact */
+.ev-input {
+  width: 100%;
+  padding: 8px 10px;
+  background: #021406;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  outline: none;
+  font-size: 14px;
+  transition: .2s;
+}
+
+.ev-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 10px var(--accent-glow);
+  transform: scale(1.01);
+}
+
+/* Card */
+.ev-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  backdrop-filter: blur(10px);
+  transition: .22s;
+}
+
+.ev-card:hover {
+  box-shadow: 0 0 18px var(--accent-glow);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* Submit button */
+.ev-btn {
+  background: var(--accent);
+  border: none;
+  padding: 10px 18px;
+  font-weight: 600;
+  color: #000;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .2s;
+  margin-top: 10px;
+}
+
+.ev-btn:hover {
+  background: var(--accent-dark);
+  box-shadow: 0 0 14px var(--accent-glow);
+  transform: translateY(-2px);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(10px); }
+  to { opacity:1; transform:translateY(0); }
+}
+
+/* Mobile */
+@media(max-width:780px){
+  .ev-grid { grid-template-columns:1fr; }
+}
