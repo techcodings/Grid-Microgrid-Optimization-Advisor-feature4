@@ -55,7 +55,7 @@ export default function GridOptimizer() {
     <div className="ev-container" style={{ position: "relative" }}>
       {/* ✅ Fixed Top-Right Back Button */}
       <a
-        href="https://energy-verse-portal.netlify.app/"
+        href="https://energy-verse-portal.netlify.app/?feature=4"
         className="btn-back-top"
         style={{
           position: "absolute",
